@@ -49,10 +49,12 @@ exemplo persistidos no projeto.
 python scripts\diagnostico_layout.py "C:\CAMINHO_LOCAL\documento.pdf"
 ```
 
-Use somente um arquivo autorizado e mantenha-o fora do repositório. O diagnóstico informa
-tipo, páginas com texto, campos, status e posição aproximada; valores são mascarados. Ele
-não grava saída por padrão. Para qualquer ajuste, use evidência estrutural redigida e
-valide a mudança com testes fictícios.
+Use somente um arquivo autorizado e mantenha-o fora do repositório. No Windows, o local
+recomendado é
+`$env:LOCALAPPDATA\pesquisa-dmv-data-pipeline-private\pdfs`. O diagnóstico informa tipo,
+páginas com texto, campos, status e posição aproximada; valores são mascarados. Ele não
+grava saída por padrão. Para qualquer ajuste, use evidência estrutural redigida e valide a
+mudança com testes fictícios.
 
 `nao_encontrado` significa que o rótulo configurado não foi localizado. Não significa que
 o campo esteja ausente no documento. A conferência final é humana.

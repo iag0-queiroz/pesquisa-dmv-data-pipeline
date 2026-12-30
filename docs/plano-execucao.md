@@ -7,6 +7,8 @@ antes de qualquer avanço.
 ## Princípios
 
 - Usar somente documentos autorizados, processados localmente.
+- Manter PDFs reais fora do repositório; no Windows, o local padrão é
+  `$env:LOCALAPPDATA\pesquisa-dmv-data-pipeline-private\pdfs`.
 - Não copiar texto, valores, identificadores, nomes ou caminhos privados para o repositório
   ou para a conversa.
 - Não estimar nem completar valores clínicos ausentes.

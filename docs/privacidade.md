@@ -6,6 +6,8 @@ armazenamento de documentos ou dados de pesquisa.
 ## Regras para o fluxo local
 
 - Execute a leitura de documentos reais somente no ambiente local autorizado.
+- Mantenha PDFs reais fora da pasta do projeto. No Windows, use
+  `$env:LOCALAPPDATA\pesquisa-dmv-data-pipeline-private\pdfs` como local padrão.
 - Não forneça documentos reais a ferramentas externas nem copie conteúdo para issues,
   conversas, logs ou relatórios versionados.
 - Mantenha documentos, planilhas, bancos, chaves e saídas fora do repositório.

@@ -12,6 +12,9 @@ sem orientação do usuário. Não criar gerador de laudos nem PDFs de exemplo p
   ou para a conversa. Use somente conteúdo fictício nos testes.
 - Não leia pastas de dados reais. O diagnóstico de arquivos deve ser executado localmente
   pelo usuário e não deve imprimir o conteúdo do laudo.
+- Mantenha PDFs reais fora do repositório. No Windows, use por padrão
+  `$env:LOCALAPPDATA\pesquisa-dmv-data-pipeline-private\pdfs`; não sincronize essa pasta
+  para serviços externos.
 - Nunca infira, estime ou preencha valores clínicos ausentes.
 - Cada campo extraído mantém valor bruto, unidade, status (`ok`, `ausente`,
   `nao_encontrado`, `ambiguo`) e origem (arquivo e página).
