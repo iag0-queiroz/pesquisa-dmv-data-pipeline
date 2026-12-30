@@ -1,0 +1,52 @@
+tipo_documento: requisicao
+assinaturas: ["impresso em:", "animal:", "responsavel:"]
+proteger_identidade: true
+secoes: []
+campos:
+  codigo_animal:
+    rotulos: ["Animal"]
+    modo: dois_pontos
+    tipo: texto
+    padrao_valor: "^\\s*(.+?)\\s+-\\s+"
+    persistir_pesquisa: false
+  nome_animal_vinculo:
+    rotulos: ["Animal"]
+    modo: dois_pontos
+    tipo: texto
+    padrao_valor: "^\\s*(?:.+?\\s+-\\s+)?([^()]+?)\\s*(?:\\([^)]*\\))?\\s*$"
+    persistir_pesquisa: false
+  tutor_vinculo:
+    rotulos: ["Responsável", "Responsavel", "Proprietário(a)",
+              "Proprietario(a)", "Proprietário", "Proprietario"]
+    modo: dois_pontos
+    tipo: texto
+    padrao_valor: "^\\s*(?:.+?\\s+-\\s+)?([^()]+?)\\s*(?:\\([^)]*\\))?\\s*$"
+    persistir_pesquisa: false
+  peso:
+    rotulos: ["Peso"]
+    modo: dois_pontos
+    tipo: composto
+    componentes:
+      - {nome: valor, unidades: ["kg"]}
+    unidade_canonica: kg
+    padrao_composto: "(?P<valor>[-+]?\\d[\\d.,]*)\\s*(?P<unidade>kg)\\s+em\\s+(?P<data>\\d{2}/\\d{2}/\\d{4})"
+  especie:
+    rotulos: ["Espécie"]
+    modo: dois_pontos
+    tipo: texto
+  sexo:
+    rotulos: ["Sexo"]
+    modo: dois_pontos
+    tipo: texto
+  raca:
+    rotulos: ["Raça"]
+    modo: dois_pontos
+    tipo: texto
+  idade:
+    rotulos: ["Idade"]
+    modo: dois_pontos
+    tipo: composto
+    componentes:
+      - {nome: anos, unidades: ["ano", "anos"]}
+      - {nome: meses, unidades: ["mês", "meses"]}
+      - {nome: dias, unidades: ["dia", "dias"]}

@@ -1,0 +1,4 @@
+# Limites TÉCNICOS (valores impossíveis). Vazio até a equipe veterinária definir.
+# Formato quando preenchido:
+# peso_kg: {min: 0, max: 100}
+{}

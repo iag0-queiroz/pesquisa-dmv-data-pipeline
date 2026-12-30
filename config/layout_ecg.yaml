@@ -1,0 +1,222 @@
+tipo_documento: ecg
+assinaturas: ["ecgdeltavet", "laudo", "segmentos"]
+proteger_identidade: true
+posicao_relativa:
+  tolerancia_vertical: 4
+  margem_incerta_vertical: 8
+  tolerancia_linha: 1.5
+  espaco_minimo_rotulo_valor: 4
+  distancia_horizontal_maxima: 250
+secoes:
+  - chave: laudo
+    titulo: LAUDO
+    campos: [numero_exame, data, nome_animal, proprietario, indicacao, ritmo, fc, onda_p, pr, qrs, qt, qtc, amplitude_p, amplitude_q, amplitude_r, amplitude_s, amplitude_t, amplitude_st, sap, saqrs, comentarios]
+  - chave: dados_animal
+    titulo: DADOS DO ANIMAL
+    campos: [idade, peso, sexo, especie, raca, pelagem]
+  - chave: condicoes_exame
+    titulo: CONDIÇÕES DO EXAME
+    campos: [horario, medicamento]
+  - chave: parametros_observados
+    titulo: PARÂMETROS OBSERVADOS
+    campos: [fc, ritmo, onda_p, pr, qrs, qt, qtc]
+  - chave: segmentos
+    titulo: SEGMENTOS
+    campos: [onda_p, pr, qrs, qt, qtc]
+  - chave: amplitude
+    titulo: AMPLITUDE
+    campos: [amplitude_p, amplitude_q, amplitude_r, amplitude_s, amplitude_t, amplitude_st]
+  - chave: medidas_angulos
+    titulo: MEDIDAS DE ÂNGULOS
+    campos: [sap, saqrs]
+  - chave: responsavel
+    titulo: RESPONSÁVEL
+    campos: []
+  - chave: comentarios
+    titulo: COMENTÁRIOS
+    campos: [comentarios]
+campos:
+  numero_exame:
+    rotulos: ["Exame nº", "Exame n°"]
+    modo: posicao_relativa
+    secao: laudo
+    tipo: texto
+    persistir_pesquisa: false
+  data:
+    rotulos: ["Data"]
+    modo: posicao_relativa
+    secao: laudo
+    tipo: texto
+  nome_animal:
+    rotulos: ["Nome do animal"]
+    modo: posicao_relativa
+    secao: laudo
+    tipo: texto
+    persistir_pesquisa: false
+  proprietario:
+    rotulos: ["Proprietário(a)", "Proprietario(a)"]
+    modo: posicao_relativa
+    secao: laudo
+    tipo: texto
+    persistir_pesquisa: false
+  indicacao:
+    rotulos: ["Indicação"]
+    modo: posicao_relativa
+    secao: laudo
+    tipo: texto
+  idade:
+    rotulos: ["Idade"]
+    modo: posicao_relativa
+    secao: dados_animal
+    tipo: composto
+    componentes:
+      - {nome: anos, unidades: ["ano", "anos", "ano(s)"]}
+      - {nome: meses, unidades: ["mês", "meses", "mês(es)", "mes(es)"]}
+  peso:
+    rotulos: ["Peso"]
+    modo: posicao_relativa
+    secao: dados_animal
+    tipo: composto
+    componentes:
+      - {nome: kg, unidades: ["kg"]}
+      - {nome: gramas, unidades: ["grama", "gramas", "grama(s)", "g"]}
+  sexo:
+    rotulos: ["Sexo"]
+    modo: posicao_relativa
+    secao: dados_animal
+    tipo: texto
+  especie:
+    rotulos: ["Espécie"]
+    modo: posicao_relativa
+    secao: dados_animal
+    tipo: texto
+  raca:
+    rotulos: ["Raça"]
+    modo: posicao_relativa
+    secao: dados_animal
+    tipo: texto
+  pelagem:
+    rotulos: ["Pelagem"]
+    modo: posicao_relativa
+    secao: dados_animal
+    tipo: texto
+  horario:
+    rotulos: ["Horário"]
+    modo: posicao_relativa
+    secao: condicoes_exame
+    tipo: texto
+  medicamento:
+    rotulos: ["Medicamento"]
+    modo: posicao_relativa
+    secao: condicoes_exame
+    tipo: texto
+  fc:
+    rotulos: ["F.C."]
+    modo: posicao_relativa
+    secao: parametros_observados
+    tipo: faixa
+    aceitar_valor_bruto: true
+    unidade_canonica: bpm
+    unidades: {bpm: 1}
+  ritmo:
+    rotulos: ["Ritmo"]
+    modo: posicao_relativa
+    secao: parametros_observados
+    tipo: texto
+  onda_p:
+    rotulos: ["Onda P"]
+    modo: posicao_relativa
+    secao: segmentos
+    tipo: numero
+    unidade_canonica: ms
+    unidades: {ms: 1}
+  pr:
+    rotulos: ["PR"]
+    modo: posicao_relativa
+    secao: segmentos
+    tipo: numero
+    unidade_canonica: ms
+    unidades: {ms: 1}
+  qrs:
+    rotulos: ["Q R S", "QRS"]
+    modo: posicao_relativa
+    secao: segmentos
+    tipo: numero
+    unidade_canonica: ms
+    unidades: {ms: 1}
+  qt:
+    rotulos: ["QT"]
+    modo: posicao_relativa
+    secao: segmentos
+    tipo: numero
+    unidade_canonica: ms
+    unidades: {ms: 1}
+  qtc:
+    rotulos: ["QTc"]
+    modo: posicao_relativa
+    secao: segmentos
+    tipo: numero
+    unidade_canonica: ""
+    unidades: {}
+  amplitude_p:
+    rotulos: ["P"]
+    modo: posicao_relativa
+    secao: amplitude
+    tipo: numero
+    unidade_canonica: mV
+    unidades: {mV: 1}
+  amplitude_q:
+    rotulos: ["Q"]
+    modo: posicao_relativa
+    secao: amplitude
+    tipo: numero
+    unidade_canonica: mV
+    unidades: {mV: 1}
+  amplitude_r:
+    rotulos: ["R"]
+    modo: posicao_relativa
+    secao: amplitude
+    tipo: numero
+    unidade_canonica: mV
+    unidades: {mV: 1}
+  amplitude_s:
+    rotulos: ["S"]
+    modo: posicao_relativa
+    secao: amplitude
+    tipo: numero
+    unidade_canonica: mV
+    unidades: {mV: 1}
+  amplitude_t:
+    rotulos: ["T"]
+    modo: posicao_relativa
+    secao: amplitude
+    tipo: numero
+    unidade_canonica: mV
+    unidades: {mV: 1}
+  amplitude_st:
+    rotulos: ["ST"]
+    modo: posicao_relativa
+    secao: amplitude
+    tipo: numero
+    unidade_canonica: mV
+    unidades: {mV: 1}
+  sap:
+    rotulos: ["SÂP", "SAP"]
+    modo: posicao_relativa
+    secao: medidas_angulos
+    tipo: numero
+    unidade_canonica: graus
+    unidades: {graus: 1, "°": 1}
+  saqrs:
+    rotulos: ["SÂQRS", "SAQRS"]
+    modo: posicao_relativa
+    secao: medidas_angulos
+    tipo: numero
+    unidade_canonica: graus
+    unidades: {graus: 1, "°": 1}
+  comentarios:
+    rotulos: ["COMENTÁRIOS"]
+    modo: tabela_espacos
+    secao: comentarios
+    tipo: texto
+    multilinha: true

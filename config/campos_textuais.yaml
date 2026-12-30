@@ -1,0 +1,15 @@
+campos:
+  - comentarios
+  - impressao_diagnostica
+  - camaras_esquerdas
+  - camaras_direitas
+  - valva_mitral
+  - valva_tricuspide
+  - valva_aortica
+  - valva_pulmonar
+  - septos
+  - pericardio
+  - outros
+  - indicacao
+  - doppler_tecidual
+  - medicamento

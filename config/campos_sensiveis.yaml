@@ -1,0 +1,16 @@
+campos:
+  - nome_animal
+  - nome_paciente
+  - proprietario
+  - responsavel
+  - veterinario_solicitante
+  - clinica
+  - cpf
+  - endereco
+  - telefone
+  - email
+  - crmv
+  - codigo_animal
+  - nome_animal_vinculo
+  - tutor_vinculo
+  - numero_exame

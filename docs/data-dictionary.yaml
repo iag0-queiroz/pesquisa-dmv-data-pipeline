@@ -1,0 +1,22 @@
+# Exemplo didático de estrutura. Não representa um documento ou conjunto de dados real.
+# Substitua os campos fictícios apenas em ambiente local autorizado.
+campos:
+  medida_exemplo:
+    descricao: Campo numérico demonstrativo
+    tipo: numero
+    unidade: unidade_exemplo
+    obrigatorio: false
+    origem: documento_ficticio
+    rotulo_no_documento: ROTULO_DEMO
+    status_possiveis:
+      - ok
+      - ausente
+      - nao_encontrado
+      - ambiguo
+  texto_exemplo:
+    descricao: Campo textual demonstrativo
+    tipo: texto
+    unidade: null
+    obrigatorio: false
+    origem: documento_ficticio
+    rotulo_no_documento: TEXTO_DEMO

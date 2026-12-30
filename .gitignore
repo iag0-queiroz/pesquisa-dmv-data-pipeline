@@ -1,0 +1,25 @@
+# Dados reais e saídas: nunca versionar
+data/
+raw/
+reais/
+expl/
+saida/
+chave_local/
+*.pdf
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+*.db
+*.sqlite
+*.sqlite3
+*.log
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.pytest_cache/
+secrets/
+outputs/
+reports/

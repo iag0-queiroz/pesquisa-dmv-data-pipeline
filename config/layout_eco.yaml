@@ -1,0 +1,372 @@
+tipo_documento: eco
+assinaturas: ["laudo ecocardiografico"]
+proteger_identidade: true
+posicao_relativa:
+  tolerancia_vertical: 4
+  margem_incerta_vertical: 8
+  tolerancia_linha: 1.5
+  espaco_minimo_rotulo_valor: 4
+  distancia_horizontal_maxima: 250
+secoes:
+  - chave: identificacao
+    titulo: Identificação
+    inicio_documento: true
+    campos: [nome_paciente, especie, raca, idade, sexo, responsavel, veterinario_solicitante, clinica, data_exame, peso]
+  - chave: modo_m_b
+    titulo: ANÁLISES - MODO M E B
+    variantes: ["ANÁLISES – MODO M E B", "ANALISES - MODO M E B"]
+    campos: [diametro_aorta, diametro_atrio_esquerdo, relacao_ae_ao, septo_interventricular_diastole, septo_interventricular_sistole, ventriculo_esquerdo_diastole, ventriculo_esquerdo_sistole, parede_livre_ve_diastole, parede_livre_ve_sistole, fracao_ejecao, fracao_encurtamento, separacao_septal_ponto_e, diametro_ve_normalizado_peso, indice_distensibilidade_ramo_direito, frequencia_ritmo]
+  - chave: doppler
+    titulo: ANÁLISES - MODO DOPPLER
+    variantes: ["ANÁLISES – MODO DOPPLER", "ANALISES - MODO DOPPLER"]
+    campos: [velocidade_fluxo_aortico, velocidade_fluxo_pulmonar, velocidade_onda_e_mitral, velocidade_onda_a_mitral, tempo_desaceleracao_onda_e_mitral, relacao_e_a, tempo_relaxamento_isovolumetrico, e_triv, doppler_tecidual, velocidade_insuficiencia_mitral, dp_dt]
+  - chave: camaras_esquerdas
+    titulo: CÂMARAS ESQUERDAS
+    campos: [camaras_esquerdas]
+  - chave: camaras_direitas
+    titulo: CÂMARAS DIREITAS
+    campos: [camaras_direitas]
+  - chave: septos
+    titulo: SEPTOS
+    campos: [septos]
+  - chave: pericardio
+    titulo: PERICÁRDIO
+    campos: [pericardio]
+  - chave: outros
+    titulo: OUTROS
+    campos: [outros]
+  - chave: valvas
+    titulo: VALVAS
+    campos: [valva_mitral, valva_tricuspide, valva_aortica, valva_pulmonar]
+  - chave: impressao_diagnostica
+    titulo: IMPRESSÃO DIAGNÓSTICA
+    campos: [impressao_diagnostica]
+campos:
+  nome_paciente:
+    rotulos: ["Nome do paciente"]
+    modo: posicao_relativa
+    modo_texto: dois_pontos
+    secao: identificacao
+    tipo: texto
+    persistir_pesquisa: false
+  especie:
+    rotulos: ["Espécie"]
+    modo: posicao_relativa
+    modo_texto: dois_pontos
+    secao: identificacao
+    tipo: texto
+  raca:
+    rotulos: ["Raça"]
+    modo: posicao_relativa
+    modo_texto: dois_pontos
+    secao: identificacao
+    tipo: texto
+  idade:
+    rotulos: ["Idade"]
+    modo: posicao_relativa
+    modo_texto: dois_pontos
+    secao: identificacao
+    tipo: texto
+  sexo:
+    rotulos: ["Sexo"]
+    modo: posicao_relativa
+    modo_texto: dois_pontos
+    secao: identificacao
+    tipo: texto
+  responsavel:
+    rotulos: ["Responsável"]
+    modo: posicao_relativa
+    modo_texto: dois_pontos
+    secao: identificacao
+    tipo: texto
+    persistir_pesquisa: false
+  veterinario_solicitante:
+    rotulos:
+      - "Médico(a) Veterinário(a) Solicitante"
+      - "Médico (a) Veterinário (a) Solicitante"
+      - "Solicitante"
+    modo: posicao_relativa
+    modo_texto: dois_pontos
+    secao: identificacao
+    tipo: texto
+    persistir_pesquisa: false
+  clinica:
+    rotulos: ["Clínica"]
+    modo: posicao_relativa
+    modo_texto: dois_pontos
+    secao: identificacao
+    tipo: texto
+    persistir_pesquisa: false
+  data_exame:
+    rotulos: ["Data do exame"]
+    modo: posicao_relativa
+    modo_texto: dois_pontos
+    secao: identificacao
+    tipo: texto
+  peso:
+    rotulos: ["Peso"]
+    modo: posicao_relativa
+    modo_texto: dois_pontos
+    secao: identificacao
+    tipo: numero
+    unidade_canonica: kg
+    unidades: {kg: 1, g: 0.001}
+    unidade_obrigatoria: true
+  diametro_aorta:
+    rotulos: ["Diâmetro da aorta"]
+    modo: tabela_espacos
+    secao: modo_m_b
+    tipo: numero
+    unidade_canonica: cm
+    unidades: {cm: 1}
+    unidade_obrigatoria: true
+  diametro_atrio_esquerdo:
+    rotulos: ["Diâmetro átrio esquerdo"]
+    modo: tabela_espacos
+    secao: modo_m_b
+    tipo: numero
+    unidade_canonica: cm
+    unidades: {cm: 1}
+    unidade_obrigatoria: true
+  relacao_ae_ao:
+    rotulos: ["Relação átrio esquerdo/aorta"]
+    modo: tabela_espacos
+    secao: modo_m_b
+    tipo: numero
+    unidade_canonica: ""
+    unidades: {}
+    unidade_obrigatoria: false
+  septo_interventricular_diastole:
+    rotulos: ["Septo Interventricular diastole"]
+    modo: tabela_espacos
+    secao: modo_m_b
+    tipo: numero
+    unidade_canonica: cm
+    unidades: {cm: 1}
+    unidade_obrigatoria: true
+  septo_interventricular_sistole:
+    rotulos: ["Septo Interventricular sistole", "Septo Interventricular sístole"]
+    modo: tabela_espacos
+    secao: modo_m_b
+    tipo: numero
+    unidade_canonica: cm
+    unidades: {cm: 1}
+    unidade_obrigatoria: true
+  ventriculo_esquerdo_diastole:
+    rotulos: ["Ventrículo esquerdo diastole"]
+    modo: tabela_espacos
+    secao: modo_m_b
+    tipo: numero
+    unidade_canonica: cm
+    unidades: {cm: 1}
+    unidade_obrigatoria: true
+  ventriculo_esquerdo_sistole:
+    rotulos: ["Ventrículo esquerdo sistole", "Ventrículo esquerdo sístole"]
+    modo: tabela_espacos
+    secao: modo_m_b
+    tipo: numero
+    unidade_canonica: cm
+    unidades: {cm: 1}
+    unidade_obrigatoria: true
+  parede_livre_ve_diastole:
+    rotulos: ["Parede livre do ventrículo esquerdo diástole"]
+    modo: tabela_espacos
+    secao: modo_m_b
+    tipo: numero
+    unidade_canonica: cm
+    unidades: {cm: 1}
+    unidade_obrigatoria: true
+  parede_livre_ve_sistole:
+    rotulos: ["Parede livre do ventrículo esquerdo sístole", "Parede livre do ventrículo esquerdo sistole"]
+    modo: tabela_espacos
+    secao: modo_m_b
+    tipo: numero
+    unidade_canonica: cm
+    unidades: {cm: 1}
+    unidade_obrigatoria: true
+  fracao_ejecao:
+    rotulos: ["Fração de ejeção"]
+    modo: tabela_espacos
+    secao: modo_m_b
+    tipo: numero
+    unidade_canonica: "%"
+    unidades: {"%": 1}
+    unidade_obrigatoria: true
+  fracao_encurtamento:
+    rotulos: ["Fração de encurtamento"]
+    modo: tabela_espacos
+    secao: modo_m_b
+    tipo: numero
+    unidade_canonica: "%"
+    unidades: {"%": 1}
+    unidade_obrigatoria: true
+  separacao_septal_ponto_e:
+    rotulos: ["Separação Septal no Ponto E"]
+    modo: tabela_espacos
+    secao: modo_m_b
+    tipo: numero
+    unidade_canonica: cm
+    unidades: {cm: 1}
+    unidade_obrigatoria: true
+  diametro_ve_normalizado_peso:
+    rotulos: ["Diâmetro interno do ventrículo esquerdo normalizado pelo peso"]
+    modo: tabela_espacos
+    secao: modo_m_b
+    tipo: texto
+  indice_distensibilidade_ramo_direito:
+    rotulos: ["Índice de distensibilidade do ramo direito da artéria pulmonar"]
+    modo: tabela_espacos
+    secao: modo_m_b
+    tipo: numero
+    unidade_canonica: "%"
+    unidades: {"%": 1}
+    unidade_obrigatoria: true
+  frequencia_ritmo:
+    rotulos: ["Frequência e Ritmo"]
+    modo: tabela_espacos
+    secao: modo_m_b
+    tipo: composto
+    padrao_composto: "(?P<frequencia>[-+]?\\d[\\d.,]*)\\s*bpm\\s*-\\s*(?P<ritmo>.+)"
+    unidade_composta: bpm
+  velocidade_fluxo_aortico:
+    rotulos: ["Velocidade máxima do fluxo aórtico"]
+    modo: tabela_espacos
+    secao: doppler
+    tipo: numero
+    unidade_canonica: cm/s
+    unidades: {"cm/s": 1}
+    unidade_obrigatoria: true
+  velocidade_fluxo_pulmonar:
+    rotulos: ["Velocidade máxima do fluxo pulmonar"]
+    modo: tabela_espacos
+    secao: doppler
+    tipo: numero
+    unidade_canonica: cm/s
+    unidades: {"cm/s": 1}
+    unidade_obrigatoria: true
+  velocidade_onda_e_mitral:
+    rotulos: ["Velocidade de onda E mitral"]
+    modo: tabela_espacos
+    secao: doppler
+    tipo: numero
+    unidade_canonica: cm/s
+    unidades: {"cm/s": 1}
+    unidade_obrigatoria: true
+  velocidade_onda_a_mitral:
+    rotulos: ["Velocidade de onda A mitral"]
+    modo: tabela_espacos
+    secao: doppler
+    tipo: numero
+    unidade_canonica: cm/s
+    unidades: {"cm/s": 1}
+    unidade_obrigatoria: true
+  tempo_desaceleracao_onda_e_mitral:
+    rotulos: ["Tempo de desaceleração de onda E mitral"]
+    modo: tabela_espacos
+    secao: doppler
+    tipo: numero
+    unidade_canonica: ms
+    unidades: {ms: 1}
+    unidade_obrigatoria: true
+  relacao_e_a:
+    rotulos: ["Relação E/A"]
+    modo: tabela_espacos
+    secao: doppler
+    tipo: numero
+    unidade_canonica: ""
+    unidades: {}
+    unidade_obrigatoria: false
+  tempo_relaxamento_isovolumetrico:
+    rotulos: ["Tempo de relaxamento isovolumétrico"]
+    modo: tabela_espacos
+    secao: doppler
+    tipo: numero
+    unidade_canonica: ms
+    unidades: {ms: 1}
+    unidade_obrigatoria: true
+  e_triv:
+    rotulos: ["E/TRIV"]
+    modo: tabela_espacos
+    secao: doppler
+    tipo: texto
+  doppler_tecidual:
+    rotulos: ["Doppler tecidual"]
+    modo: tabela_espacos
+    secao: doppler
+    tipo: texto
+  velocidade_insuficiencia_mitral:
+    rotulos: ["Velocidade da insuficiência mitral"]
+    modo: tabela_espacos
+    secao: doppler
+    tipo: numero
+    unidade_canonica: cm/s
+    unidades: {"cm/s": 1}
+    unidade_obrigatoria: true
+  dp_dt:
+    rotulos: ["-dP/Dt"]
+    modo: tabela_espacos
+    secao: doppler
+    tipo: numero
+    unidade_canonica: mmHg/s
+    unidades: {"mmhg/s": 1}
+    unidade_obrigatoria: true
+  camaras_esquerdas:
+    rotulos: ["Câmaras esquerdas"]
+    modo: dois_pontos
+    secao: camaras_esquerdas
+    tipo: texto
+    multilinha: true
+  camaras_direitas:
+    rotulos: ["Câmaras direitas"]
+    modo: dois_pontos
+    secao: camaras_direitas
+    tipo: texto
+    multilinha: true
+  septos:
+    rotulos: ["Septos"]
+    modo: dois_pontos
+    secao: septos
+    tipo: texto
+    multilinha: true
+  pericardio:
+    rotulos: ["Pericárdio"]
+    modo: dois_pontos
+    secao: pericardio
+    tipo: texto
+    multilinha: true
+  outros:
+    rotulos: ["Outros"]
+    modo: dois_pontos
+    secao: outros
+    tipo: texto
+    multilinha: true
+  valva_mitral:
+    rotulos: ["Mitral"]
+    modo: dois_pontos
+    secao: valvas
+    tipo: texto
+    multilinha: true
+  valva_tricuspide:
+    rotulos: ["Tricúspide"]
+    modo: dois_pontos
+    secao: valvas
+    tipo: texto
+    multilinha: true
+  valva_aortica:
+    rotulos: ["Aórtica"]
+    modo: dois_pontos
+    secao: valvas
+    tipo: texto
+    multilinha: true
+  valva_pulmonar:
+    rotulos: ["Pulmonar"]
+    modo: dois_pontos
+    secao: valvas
+    tipo: texto
+    multilinha: true
+  impressao_diagnostica:
+    rotulos: ["Impressão diagnóstica"]
+    modo: dois_pontos
+    secao: impressao_diagnostica
+    tipo: texto
+    multilinha: true

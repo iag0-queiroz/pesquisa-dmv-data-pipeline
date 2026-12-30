@@ -1,0 +1,12 @@
+# Mapeamento didatico com nomes de coluna genericos.
+# Troque os valores pelos cabeçalhos reais do "banco de dados DMV.xlsx".
+animal_id: animal_id
+arquivo: Arquivo
+tipo_exame: Tipo do exame
+idade_anos: Idade (anos)
+peso_kg: Peso (kg)
+ae_ao: AE/Ao
+dived_mm: DIVEd (mm)
+dives_mm: DIVEs (mm)
+fe_pct: FE (%)
+insuficiencia_mitral: Regurgitação mitral
